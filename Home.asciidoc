@@ -3,6 +3,7 @@ Welcome to the ironseed_fpc wiki! [Or, in this case, the notes jotting pad]
 Current Bugs that need squashing:
 
 1) Loading a save game from an empty save slot will result in the termination of IronSeed.  This really should be handled more elegantly, with the save slot being described as "empty" and the load option for that slot being unavailable.
+
 2) Termination of IronSeed due to a bug can result in the situation where attempting to run IronSeed again will result in an immediate out of memory error, and the termination of IronSeed again.  Waiting a reasonable amount of time can allow IronSeed to be run again, but this should really not be necessary.
 
 ToDo:
